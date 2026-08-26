@@ -95,3 +95,4 @@ contract PythChainlinkAdapter is ChainlinkAdapterBase {
         );
     }
 }
+```[cite: 6]
